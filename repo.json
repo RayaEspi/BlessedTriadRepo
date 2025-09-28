@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Raya Espi",
+    "Name": "Blessed Triad",
+    "Description": "A gamba plugin",
+    "InternalName": "BlessedTriad",
+    "AssemblyVersion": "0.0.0.1",
+    "Changelog": "First release version",
+    "RepoUrl": "https://github.com/RayaEspi/BlessedTriadRepo",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "gamba",
+      "gamble",
+      "raya",
+      "espi"
+    ],
+    "DalamudApiLevel": 13,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 0,
+    "DownloadCount": 0,
+    "IconUrl": "https://espi-couple.com/assets/img/lespi_500.png",
+    "DownloadLinkInstall": "",
+    "DownloadLinkTesting": "",
+    "DownloadLinkUpdate": ""
+  }
+]

@@ -20,8 +20,8 @@
     "LastUpdated": 0,
     "DownloadCount": 0,
     "IconUrl": "https://espi-couple.com/assets/img/lespi_500.png",
-    "DownloadLinkInstall": "",
-    "DownloadLinkTesting": "",
-    "DownloadLinkUpdate": ""
+    "DownloadLinkInstall": "https://github.com/RayaEspi/BlessedTriadRepo/releases/download/0.0.0.1/BlessedTriad.zip",
+    "DownloadLinkTesting": "https://github.com/RayaEspi/BlessedTriadRepo/releases/download/0.0.0.1/BlessedTriad.zip",
+    "DownloadLinkUpdate": "https://github.com/RayaEspi/BlessedTriadRepo/releases/download/0.0.0.1/BlessedTriad.zip"
   }
 ]
